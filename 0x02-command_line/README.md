@@ -1,0 +1,1 @@
+This practical assignment introduces essential Linux command-line operations and Bash scripting. You will navigate the filesystem, manage files and directories, search for information, and automate the creation of a website project using a shell script.
